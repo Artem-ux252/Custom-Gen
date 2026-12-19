@@ -1,5 +1,7 @@
 # Custom World Gen (мод для Minecraft 26.2, Fabric)
 
+**Скачать готовый jar:** [ Releases · v1.0.0 ](https://github.com/Artem-ux252/Custom-Gen/releases/tag/v1.0.0) → `customgen-1.0.0.jar`
+
 Мод добавляет в **настройки создания мира** выбор генератора:
 **«Стандартная»** (обычная ванильная генерация) и **«Мод (своя генерация)»**.
 
