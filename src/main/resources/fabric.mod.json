@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "customgen",
+	"version": "${version}",
+	"name": "Custom World Gen",
+	"description": "Добавляет в настройки создания мира выбор генератора: стандартный или мод.",
+	"authors": [
+		"customgen"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.user.customgen.CustomGenMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

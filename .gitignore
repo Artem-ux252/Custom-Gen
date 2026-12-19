@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+gradle.properties.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Fabric / Minecraft run dirs
+run/
+crash-reports/
+logs/
+launcher_logs.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Built artifacts (собираются через ./gradlew build)
+build/libs/*.jar
